@@ -1,0 +1,10 @@
+{
+  "description": "rabbitmq jsonnet library",
+  "groups": "rabbitmq.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/rabbitmq/cluster-operator",
+    "assets": "cluster-operator.yml",
+    "versionLimit": 4
+  }
+}
